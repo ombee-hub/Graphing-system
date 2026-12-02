@@ -3,3 +3,6 @@
 *.xls
 *.xlsm
 *.csv
+
+# שמות קבצי לקוח מקוריים
+excel/names.js
